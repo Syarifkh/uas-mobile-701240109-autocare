@@ -1,17 +1,41 @@
-# autocare
+# AutoCare
 
-A new Flutter project.
+AutoCare adalah aplikasi mobile berbasis Flutter untuk mencatat riwayat servis kendaraan dan mengatur pengingat servis berdasarkan tanggal atau odometer. Data disimpan secara lokal menggunakan SQLite.
 
-## Getting Started
+## Identitas
 
-This project is a starting point for a Flutter application.
+- Nama: Syarif Khusen
+- NIM: [NIM]
+- Program Studi: Sistem Informasi
+- Universitas: UIN Sulthan Thaha Saifuddin Jambi
+- Mata Kuliah: Pemrograman Mobile
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Mengelola data kendaraan.
+- Mencatat riwayat servis kendaraan.
+- Membuat dan mengelola pengingat servis.
+- Menyimpan data secara lokal dengan SQLite.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshot
+
+<img src="screenshots/beranda.jpeg" width="180" alt="Beranda">
+<img src="screenshots/kendaraan.jpeg" width="180" alt="Data kendaraan">
+<img src="screenshots/riwayat.jpeg" width="180" alt="Riwayat servis">
+<img src="screenshots/form-servis.jpeg" width="180" alt="Form servis">
+<img src="screenshots/pengingat.jpeg" width="180" alt="Pengingat servis">
+
+## Cara Menjalankan
+
+Pastikan Flutter SDK dan Android SDK sudah terpasang. Ganti `USERNAME` dengan username GitHub kamu.
+
+```bash
+git clone https://github.com/Syarifkh/autocare.git
+cd AutoCare
+flutter pub get
+flutter run
+```
+
+## Download APK
+
+[Unduh AutoCare.apk](./AutoCare.apk)
