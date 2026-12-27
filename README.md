@@ -5,7 +5,7 @@ AutoCare adalah aplikasi mobile berbasis Flutter untuk mencatat riwayat servis k
 ## Identitas
 
 - Nama: Syarif Khusen
-- NIM: [NIM]
+- NIM: 701240109
 - Program Studi: Sistem Informasi
 - Universitas: UIN Sulthan Thaha Saifuddin Jambi
 - Mata Kuliah: Pemrograman Mobile
